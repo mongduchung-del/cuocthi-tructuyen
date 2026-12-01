@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đang chuyển hướng – Cuộc thi trực tuyến UBND xã Phú Thịnh</title>
+
+  <!-- BƯỚC XÁC MINH TÊN MIỀN ZALO:
+       Trên trang Verify Domain của Zalo, chọn xác minh bằng Thẻ Meta (Meta tag),
+       thay chuỗi DAN_MA_XAC_MINH_ZALO_TAI_DAY bằng mã content mà Zalo cấp -->
+  <meta name="zalo-platform-site-verification" content="DAN_MA_XAC_MINH_ZALO_TAI_DAY" />
+
+  <style>
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: linear-gradient(135deg, #A90F24, #E52332, #FF8A36); color: #fff;
+      text-align: center; padding: 20px;
+    }
+    .hop {
+      background: rgba(255, 255, 255, 0.16); backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 20px;
+      padding: 28px 24px; max-width: 400px; width: 100%;
+    }
+    .vong-xoay {
+      width: 40px; height: 40px; border: 4px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #FFD166; border-radius: 50%; margin: 0 auto 14px;
+      animation: xoay 0.8s linear infinite;
+    }
+    @keyframes xoay { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div class="hop">
+    <div class="vong-xoay"></div>
+    <h2 style="margin:0 0 8px;font-size:18px;">Đang kết nối hệ thống...</h2>
+    <p style="margin:0;font-size:14px;opacity:0.92;">Vui lòng chờ trong giây lát để vào Cuộc thi trực tuyến.</p>
+  </div>
+
+  <script>
+    var GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbynvmKG6juYbxQVyI0ic6QV36gKZImEfSLTtW2O397tbl2tNVvSgRSwOYW8noIBjW-Q/exec';
+    (function () {
+      var query = window.location.search || '';
+      window.location.replace(GAS_WEB_APP_URL + query);
+    })();
+  </script>
+</body>
+</html>
